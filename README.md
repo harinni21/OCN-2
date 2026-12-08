@@ -1,14 +1,4 @@
 # Voltage---Current-Characteristics-of-LED/LASER
-# Fiber Optic LED and LASER Characteristics
-
-## AIM
-- To study and plot the V-I characteristics of fiber optic LED (850 nm) source for the CW.  
-- To study  and plot the V-I characteristics of fiber optic LASER (1310 nm) source for the CW.  
-
----
-## EQUIPMENTS REQUIRED
-- FOM-1A module, Optical patch cords.
-- FOM-1B module, Optical patch cords.
 ---
 ## PROCEDURE for LED CHARACTERISTICS
 - Make sure that the FOM-1A module is OFF.
@@ -60,3 +50,22 @@ Key points:
 ## TABULATION LED Characteristics (850 nm)
 
 <img width="1600" height="1537" alt="image" src="https://github.com/user-attachments/assets/51c6c5d9-f192-4ae1-9ef7-e515aad3e7a6" />
+
+
+<img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
+
+## TABULATION LASER Characteristics (1310 nm)
+
+<img width="1600" height="1236" alt="image" src="https://github.com/user-attachments/assets/45cbccae-d6c4-4647-ae75-11d7cea7cdd9" />
+
+---
+
+## MODEL GRAPH
+
+<img width="1344" height="1080" alt="image" src="https://github.com/user-attachments/assets/34954bbe-0c36-4312-9393-6e2d862acc6d" />
+
+---
+
+## RESULT
+- The VI characteristics of the fiber optic LED and LASER were studied.  
+
